@@ -15,3 +15,16 @@
 # ESCOLA POLITÉCNICA
 
 
+# Título: _**Aplicativo Equilíbrio e Saúde**_
+
+ **Alunos - Luis Henrique Mattes de Souza; Gabriel Riva; João Vitor Emocri Lauschner; Paulo Henrique Trentin João Vitor Emocri; Sidnei Junior Pires da Silva.**
+### Chapecó, 23 de novembro de 2023. 
+
+*** 
+
+
+# 1. Introdução
+## 1.1 Resumo do Projeto 
+```diff
+- ESCREVER UM BREVE RESUMO
+
