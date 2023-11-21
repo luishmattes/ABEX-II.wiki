@@ -27,4 +27,15 @@
 ## 1.1 Resumo do Projeto 
 ```diff
 - ESCREVER UM BREVE RESUMO
+```
+
+
+
+## **2.2 Requisitos funcionais**
+
+### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+```diff
+- Incluir todos os casos de uso que se pretende implementar em uma liberação. 
+Pode-se incluir ainda: um certo caso de uso e seus relacionamentos, todos os 
+casos de uso para um certo ator. 
 
