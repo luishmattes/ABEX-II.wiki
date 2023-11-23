@@ -17,7 +17,7 @@
 
 # Título: _**Aplicativo Equilíbrio e Saúde**_
 
- **Alunos - Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio Stanicki Luiz; Paulo Henrique Trentin; Sidnei Júnior Pires da Silva.**
+ **Acadêmicos- Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio Stanicki Luiz; Paulo Henrique Trentin; Sidnei Júnior Pires da Silva.**
 ### Chapecó, 23 de novembro de 2023. 
 
 *** 
