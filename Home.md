@@ -53,7 +53,7 @@ O caso de uso "Aplicativo Quiz Saudável" possibilita que usuários interajam co
  </tr>
  <tr>
  <td style="width: 25%; border: 2px solid black;">
- <img src= https://github.com/luishmattes/ABEX-II/blob/421f31445341e1f5aef41c9de0a8142a4177d353/wiki_images/Caso%20de%20uso%20-%20UML.jpg =true align=middle>
+ <img src= https://github.com/luishmattes/ABEX-II/blob/1da0c50944d44a2f8988fa342e47e620ffd4c609/wiki_images/Caso%20de%20uso.jpg =true align=middle>
  </td>
  </tr>
  <tr>
