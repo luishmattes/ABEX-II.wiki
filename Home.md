@@ -37,8 +37,7 @@
 
 
 <body>
-<!--StartFragment--><table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- 
-Aplicando Azul Marinho em todo o conteúdo da tabela -->
+<!--StartFragment--><table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- -->
  <thead style="width: 25%; border: 2px solid black;">
  <th style="width: 25%; border: 2px solid black;">
  Diagrama de Casos de Uso
@@ -67,44 +66,34 @@ O caso de uso "Aplicativo Quiz Saudável" possibilita que usuários interajam co
 
 
 
+# TITULO VAI AQUI!
+
+## Maria: Exemplo Inspirador de Estilo de Vida Saudável no Home Office
+
+Maria é uma profissional comprometida com o home office, destacando-se por sua rotina ativa e saudável, superando os desafios associados ao sedentarismo. Adotando estratégias proativas, ela realiza pausas regulares, pratica exercícios ao longo do dia e enxerga a academia como uma oportunidade para fortalecer seu corpo e se integrar a uma comunidade de valores compartilhados.
+
+Sua abordagem criativa à atividade física se estende à escolha de métodos de transporte ativos e à participação em atividades ao ar livre. Maria complementa seu estilo de vida saudável com escolhas conscientes e nutritivas na alimentação. Sua história serve como inspiração, mostrando que é possível manter um equilíbrio saudável enquanto trabalha em casa, sem a necessidade de iniciar projetos desconfortáveis de vida saudável.
+
+## João: Desafios do Sedentarismo no Home Office
+
+Por outro lado, João, ao adotar o home office como ambiente principal de trabalho, enfrenta uma série de desafios relacionados ao sedentarismo e problemas de saúde. A natureza sedentária de seu trabalho remoto, combinada com a falta de uma rotina estruturada, contribui para problemas físicos e impacta negativamente seu bem-estar geral.
+
+O ambiente conveniente do home office torna-se uma armadilha para João, que muitas vezes passa longas horas sentado em frente ao computador, comprometendo sua postura e propiciando dores musculares. A ausência de intervalos regulares para atividade física intensifica esses problemas, resultando em desconfortos persistentes.
+
+Apesar do desejo de João de priorizar sua saúde, ele enfrenta desafios emocionais, como resistência à ideia de frequentar uma academia e a percepção avassaladora de iniciar um projeto de vida saudável.
+
+## Maria Estende uma Mão Amiga a João
+
+Maria, percebendo a inquietação de João em relação ao sedentarismo, decide estender uma mão amiga para ajudá-lo a transformar seu estilo de vida. Com empatia, Maria compartilha suas próprias experiências, destacando como pequenas mudanças graduais fizeram uma diferença significativa em sua vida.
+
+Reconhecendo os desafios emocionais de João, Maria oferece orientação prática, sugerindo maneiras simples de introduzir atividades físicas na rotina diária de trabalho remoto. Alternativas flexíveis, como exercícios simples de alongamento e caminhadas curtas durante as pausas, são propostas para superar a resistência à academia.
+
+Maria também compartilha dicas sobre escolhas alimentares conscientes, incentivando João a encarar essas mudanças como uma jornada personalizada, adaptada às suas preferências e limitações individuais.
+
+## Parceria de Apoio Mútuo: Transformando Desafios em Vitórias
+
+Ao longo do tempo, Maria e João estabelecem uma parceria de apoio mútuo, enfrentando desafios e celebrando pequenas vitórias. A jornada para um estilo de vida mais saudável torna-se uma experiência colaborativa e positiva, fortalecendo suas resoluções individuais.
+
+Essa conexão inesperada não só impacta positivamente suas vidas, mas também cria um ambiente de apoio mútuo em um mundo cada vez mais virtual. A saúde física e mental torna-se uma jornada compartilhada, onde Maria e João inspiram outros a buscar um equilíbrio saudável no home office.
 
 
-
-
-
-
-
-
-# História de Transformação de Sandro com o "Quiz Saudável"
-
-Sandro trabalha como programador e tem enfrentado problemas de saúde devido ao sedentarismo, sem se sentir confortável com a ideia de frequentar uma academia para praticar atividades físicas.
-
-## O "Quiz Saudável": Uma Solução Inovadora
-
-Diante desses desafios, um grupo de estudantes estava determinado a criar uma solução que não apenas abordasse o sedentarismo, mas também tornasse o processo divertido e envolvente. Foi assim que nasceu o **"Quiz Saudável"**.
-
-### Um Novo Capítulo Começa
-
-Sandro, inicialmente cético em relação à eficácia do aplicativo, decidiu dar uma chance à proposta inovadora. Ele baixou o "Quiz Saudável" e se viu imerso em uma experiência única. O aplicativo oferecia uma abordagem lúdica para aprender sobre saúde, desafiando-o com perguntas envolventes e educativas.
-
-### 1. A Jornada do Conhecimento
-
-Cada resposta correta não apenas contribuía para a pontuação de Sandro, mas também desbloqueava atividades físicas divertidas e desafiadoras. Desde simples alongamentos até mini-desafios que podiam ser realizados em casa ou no escritório, o "Quiz Saudável" transformou a ideia de exercícios físicos em uma jornada empolgante.
-
-### 2. Comunidade Saudável
-
-O aplicativo não apenas incentivou Sandro a cuidar de sua saúde física, mas também o conectou a uma comunidade vibrante de usuários com objetivos semelhantes. Trocar dicas, compartilhar conquistas e desafiar amigos para competições saudáveis adicionaram uma dimensão social à experiência, tornando-a ainda mais envolvente.
-
-### 3. Personalização para o Bem-Estar
-
-Percebendo que cada pessoa é única, o "Quiz Saudável" incorporou uma abordagem personalizada. Com base nas preferências e níveis de condicionamento de Sandro, o aplicativo ajustava as atividades propostas, garantindo que fossem desafiadoras, mas sempre alcançáveis.
-
-### 4. Resultados Positivos
-
-Com o tempo, Sandro notou mudanças significativas em seu bem-estar. Além de sentir-se mais energizado e alerta no trabalho, ele percebeu melhorias em sua saúde física geral. A comunidade do "Quiz Saudável" não apenas o apoiou, mas também celebrou suas conquistas, tornando o processo de adoção de hábitos saudáveis uma jornada coletiva.
-
-### 5. Expansão e Impacto
-
-Impressionados com os resultados alcançados por Sandro, os desenvolvedores do "Quiz Saudável" começaram a expandir seu alcance. Parcerias com empresas, escolas e organizações de saúde permitiram que o aplicativo impactasse positivamente a vida de um número cada vez maior de pessoas.
-
-Assim, a simples ideia de resolver um problema pessoal transformou-se em uma jornada coletiva de transformação, conectando pessoas em busca de uma vida mais saudável e equilibrada. Sandro não apenas encontrou uma solução para seus problemas de saúde, mas também se tornou um embaixador entusiasta de um estilo de vida saudável, graças ao poder do "Quiz Saudável".
