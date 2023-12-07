@@ -46,8 +46,15 @@
  <tbody style="width: 25%; border: 2px solid black;">
  <tr>
  <td colspan="2" class="bold-title">
- <b>Equilíbrio e Saúde - Quiz saudável:</b>
-O caso de uso "Aplicativo Quiz Saudável" possibilita que usuários interajam com o sistema de forma aprimorada em busca de hábitos saudáveis. Ele oferece funcionalidades como o cadastro do usuário, escolha de modos de jogo, resposta a perguntas, sugestão de atividades saudáveis, exibição de dicas de saúde, configuração de lembretes e visualização do progresso. Essas interações visam proporcionar uma experiência envolvente, educativa e personalizada, incentivando o usuário a adotar um estilo de vida mais saudável.
+João é um profissional que adotou o home office como seu principal ambiente de trabalho, e ele se depara com uma série de desafios relacionados ao sedentarismo e questões de saúde. Consciente da necessidade de melhorar seu estilo de vida, João decide buscar orientações de profissionais da saúde para iniciar uma mudança de hábitos visando uma vida mais saudável.
+
+Para dar início a essa jornada, João agenda uma consulta médica, com o objetivo de realizar uma avaliação de sua condição de saúde atual. O sistema de agendamento confirma a marcação da consulta, e João comparece pontualmente no dia marcado.
+
+Na consulta, o médico realiza uma avaliação abrangente da saúde de João, levando em consideração seu estilo de vida sedentário. O profissional fornece orientações específicas, incluindo recomendações de atividade física, mudanças na alimentação e outros cuidados necessários para promover uma vida mais saudável.
+
+O médico documenta todas as orientações e compartilha informações relevantes com João. O médico também encaminha João para profissionais especializados, como um nutricionista e fisioterapeuta. Além disso, sugere que João considere a prática de atividades físicas com o acompanhamento de um profissional, como um personal trainer.
+
+Assim, João recebe uma abordagem abrangente para sua saúde, envolvendo profissionais especializados que o ajudarão em diferentes aspectos, desde a alimentação até a atividade física. 
  </td>
  </tr>
  <tr>
@@ -59,41 +66,3 @@ O caso de uso "Aplicativo Quiz Saudável" possibilita que usuários interajam co
  <td style="width: 25%; border: 2px solid black;"><!--EndFragment-->
 </body>
 </html>
-
-
-
-
-
-
-
-# TITULO VAI AQUI!
-
-## Maria: Exemplo Inspirador de Estilo de Vida Saudável no Home Office
-
-Maria é uma profissional comprometida com o home office, destacando-se por sua rotina ativa e saudável, superando os desafios associados ao sedentarismo. Adotando estratégias proativas, ela realiza pausas regulares, pratica exercícios ao longo do dia e enxerga a academia como uma oportunidade para fortalecer seu corpo e se integrar a uma comunidade de valores compartilhados.
-
-Sua abordagem criativa à atividade física se estende à escolha de métodos de transporte ativos e à participação em atividades ao ar livre. Maria complementa seu estilo de vida saudável com escolhas conscientes e nutritivas na alimentação. Sua história serve como inspiração, mostrando que é possível manter um equilíbrio saudável enquanto trabalha em casa, sem a necessidade de iniciar projetos desconfortáveis de vida saudável.
-
-## João: Desafios do Sedentarismo no Home Office
-
-Por outro lado, João, ao adotar o home office como ambiente principal de trabalho, enfrenta uma série de desafios relacionados ao sedentarismo e problemas de saúde. A natureza sedentária de seu trabalho remoto, combinada com a falta de uma rotina estruturada, contribui para problemas físicos e impacta negativamente seu bem-estar geral.
-
-O ambiente conveniente do home office torna-se uma armadilha para João, que muitas vezes passa longas horas sentado em frente ao computador, comprometendo sua postura e propiciando dores musculares. A ausência de intervalos regulares para atividade física intensifica esses problemas, resultando em desconfortos persistentes.
-
-Apesar do desejo de João de priorizar sua saúde, ele enfrenta desafios emocionais, como resistência à ideia de frequentar uma academia e a percepção avassaladora de iniciar um projeto de vida saudável.
-
-## Maria Estende uma Mão Amiga a João
-
-Maria, percebendo a inquietação de João em relação ao sedentarismo, decide estender uma mão amiga para ajudá-lo a transformar seu estilo de vida. Com empatia, Maria compartilha suas próprias experiências, destacando como pequenas mudanças graduais fizeram uma diferença significativa em sua vida.
-
-Reconhecendo os desafios emocionais de João, Maria oferece orientação prática, sugerindo maneiras simples de introduzir atividades físicas na rotina diária de trabalho remoto. Alternativas flexíveis, como exercícios simples de alongamento e caminhadas curtas durante as pausas, são propostas para superar a resistência à academia.
-
-Maria também compartilha dicas sobre escolhas alimentares conscientes, incentivando João a encarar essas mudanças como uma jornada personalizada, adaptada às suas preferências e limitações individuais.
-
-## Parceria de Apoio Mútuo: Transformando Desafios em Vitórias
-
-Ao longo do tempo, Maria e João estabelecem uma parceria de apoio mútuo, enfrentando desafios e celebrando pequenas vitórias. A jornada para um estilo de vida mais saudável torna-se uma experiência colaborativa e positiva, fortalecendo suas resoluções individuais.
-
-Essa conexão inesperada não só impacta positivamente suas vidas, mas também cria um ambiente de apoio mútuo em um mundo cada vez mais virtual. A saúde física e mental torna-se uma jornada compartilhada, onde Maria e João inspiram outros a buscar um equilíbrio saudável no home office.
-
-
