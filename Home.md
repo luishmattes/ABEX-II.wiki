@@ -48,6 +48,7 @@
  <td colspan="2" class="bold-title">
 João é um profissional que adotou o home office como seu principal ambiente de trabalho, e ele se depara com uma série de desafios relacionados ao sedentarismo e questões de saúde. Consciente da necessidade de melhorar seu estilo de vida, João decide buscar orientações de profissionais da saúde para iniciar uma mudança de hábitos visando uma vida mais saudável.
 
+
 Para dar início a essa jornada, João agenda uma consulta médica, com o objetivo de realizar uma avaliação de sua condição de saúde atual. O sistema de agendamento confirma a marcação da consulta, e João comparece pontualmente no dia marcado.
 
 Na consulta, o médico realiza uma avaliação abrangente da saúde de João, levando em consideração seu estilo de vida sedentário. O profissional fornece orientações específicas, incluindo recomendações de atividade física, mudanças na alimentação e outros cuidados necessários para promover uma vida mais saudável.
