@@ -60,7 +60,7 @@ Assim, João recebe uma abordagem abrangente para sua saúde, envolvendo profiss
  </tr>
  <tr>
  <td style="width: 25%; border: 2px solid black;">
- <img src= https://github.com/luishmattes/ABEX-II/blob/1da0c50944d44a2f8988fa342e47e620ffd4c609/wiki_images/Caso%20de%20uso.jpg =true align=middle>
+ <img src= https://github.com/luishmattes/ABEX-II/blob/e9c002fba77632b892ef1d833e8881147f18fd4b/wiki_images/Diagrama%20Caso%20de%20Uso.png =true align=middle>
  </td>
  </tr>
  <tr>
