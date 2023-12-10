@@ -24,14 +24,14 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
 *** 
 
 
-# 1. Introdução
-## 1.1 Resumo do Projeto 
+# Introdução
+## Resumo do Projeto 
 #### Um aplicativo inovador que visa promover um estilo de vida saudável por meio de um jogo educativo e divertido. O "Quiz Saudável" é um aplicativo que oferece aos usuários a oportunidade de aprender sobre saúde enquanto se divertem respondendo a perguntas e participando de atividades saudáveis. 
 
 
-## **2 Requisitos funcionais**
+## **Requisitos funcionais**
 
-### 2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+### Diagramas de casos de uso (Modelo UML de Casos de Uso)
 <html>
 <body>
 <!--StartFragment-->
