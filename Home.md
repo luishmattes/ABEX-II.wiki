@@ -117,3 +117,17 @@ TEXTO AQUI SE TIVER !!!!
  <td style="width: 25%; border: 2px solid black;"><!--EndFragment-->
 </body>
 </html>
+
+# 3	Análise de UCP
+```diff
+- Com as tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points - UCP. (COCOMO, Planning Poker e APF).Descreve-se aqui uma primeira visão das tecnologias para operacionalização.
+```
+# 
+**Referências:**
+
+### IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
+### IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes — Requirements engineering
+
+```diff
+- OBSERVAÇÃO: Os itens deste modelo de especificação, recomendado pela IEEE, poderão ser complementados com novos itens caso sejam justificáveis. 
+```
