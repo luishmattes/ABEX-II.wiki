@@ -15,9 +15,10 @@
 # ESCOLA POLITÉCNICA
 
 
-# _**Equilíbrio e Saúde**_
+# _**Título: Equilíbrio e Saúde**_
 
- **Acadêmicos: Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio Stanicki Luiz; Paulo Henrique Trentin; Sidnei Júnior Pires da Silva.**
+## _**Equipe (Desenvolvedores)**_
+Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio Stanicki Luiz; Paulo Henrique Trentin; Sidnei Júnior Pires da Silva.
 ### Chapecó, 23 de novembro de 2023. 
 
 *** 
