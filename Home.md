@@ -29,7 +29,24 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
 #### Um aplicativo inovador que visa promover um estilo de vida saudável por meio de um jogo educativo e divertido. O "Quiz Saudável" é um aplicativo que oferece aos usuários a oportunidade de aprender sobre saúde enquanto se divertem respondendo a perguntas e participando de atividades saudáveis. 
 
 
-## **Requisitos funcionais**
+#	Requisitos específicos
+
+## 2.1	Interfaces externas
+
+### 2.1.2	Requisitos para interfaces gráficas de usuário (mokups/wireframes)
+```diff
+- Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
+●	Um esboço do layout gráfico sugerido para a interface;
+●	Uma descrição dos relacionamentos com outras interfaces;
+●	Um diagrama de estados/atividades, caso necessário para melhor entender-se o comportamento requerido da interface;
+●	Uma lista dos campos de dados da interface;
+●	Uma lista dos comandos da interface;
+●	BPM;
+```
+
+
+
+# **Requisitos funcionais**
 
 ### Diagramas de casos de uso (Modelo UML de Casos de Uso)
 <html>
@@ -57,6 +74,38 @@ Na consulta, o médico realiza uma avaliação abrangente da saúde de João, le
 O médico documenta todas as orientações e compartilha informações relevantes com João. O médico também encaminha João para profissionais especializados, como um nutricionista e fisioterapeuta. Além disso, sugere que João considere a prática de atividades físicas com o acompanhamento de um profissional, como um personal trainer.
 
 Assim, João recebe uma abordagem abrangente para sua saúde, envolvendo profissionais especializados que o ajudarão em diferentes aspectos, desde a alimentação até a atividade física. 
+ </td>
+ </tr>
+ <tr>
+ <td style="width: 25%; border: 2px solid black;">
+ <img src= https://github.com/luishmattes/ABEX-II/blob/e9c002fba77632b892ef1d833e8881147f18fd4b/wiki_images/Diagrama%20Caso%20de%20Uso.png =true align=middle>
+ </td>
+ </tr>
+ <tr>
+ <td style="width: 25%; border: 2px solid black;"><!--EndFragment-->
+</body>
+</html>
+
+# **2.4	Objetos/Classes**
+
+### 2.4.1	Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos)
+
+<html>
+<body>
+<!--StartFragment-->
+
+
+<body>
+<!--StartFragment--><table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- -->
+ <thead style="width: 25%; border: 2px solid black;">
+ <th style="width: 25%; border: 2px solid black;">
+ Diagrama de Classe UML - Modelo Conceitual
+ </th>
+ </thead>
+ <tbody style="width: 25%; border: 2px solid black;">
+ <tr>
+ <td colspan="2" class="bold-title">
+TEXTO AQUI SE TIVER !!!!
  </td>
  </tr>
  <tr>
