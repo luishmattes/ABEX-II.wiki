@@ -10,17 +10,12 @@
         <tr>
   </tbody> 
 
-
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ 
 # ESCOLA POLITÉCNICA
-
-
 # _**Título: Equilíbrio e Saúde**_
-
 ## _**Equipe (Desenvolvedores)**_
 Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio Stanicki Luiz; Paulo Henrique Trentin; Sidnei Júnior Pires da Silva.
 ### Chapecó, 23 de novembro de 2023. 
-
 *** 
 
 
@@ -34,8 +29,9 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
 ## 2.1	Interfaces externas
 
 ### 2.1.2	Requisitos para interfaces gráficas de usuário (mokups/wireframes)
+
 ```diff
-- Sugere-se, no caso de interfaces gráficas, a inclusão dos seguintes elementos:
+
 ●	Um esboço do layout gráfico sugerido para a interface;
 ●	Uma descrição dos relacionamentos com outras interfaces;
 ●	Um diagrama de estados/atividades, caso necessário para melhor entender-se o comportamento requerido da interface;
@@ -52,8 +48,6 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
 <html>
 <body>
 <!--StartFragment-->
-
-
 <body>
 <!--StartFragment--><table style="border-collapse: collapse; width: 100%; color: #000080;"> <!-- -->
  <thead style="width: 25%; border: 2px solid black;">
@@ -65,14 +59,9 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
  <tr>
  <td colspan="2" class="bold-title">
 João é um profissional que adotou o home office como seu principal ambiente de trabalho, e ele se depara com uma série de desafios relacionados ao sedentarismo e questões de saúde. Consciente da necessidade de melhorar seu estilo de vida, João decide buscar orientações de profissionais da saúde para iniciar uma mudança de hábitos visando uma vida mais saudável.
-
-
 Para dar início a essa jornada, João agenda uma consulta médica, com o objetivo de realizar uma avaliação de sua condição de saúde atual. O sistema de agendamento confirma a marcação da consulta, e João comparece pontualmente no dia marcado.
-
 Na consulta, o médico realiza uma avaliação abrangente da saúde de João, levando em consideração seu estilo de vida sedentário. O profissional fornece orientações específicas, incluindo recomendações de atividade física, mudanças na alimentação e outros cuidados necessários para promover uma vida mais saudável.
-
 O médico documenta todas as orientações e compartilha informações relevantes com João. O médico também encaminha João para profissionais especializados, como um nutricionista e fisioterapeuta. Além disso, sugere que João considere a prática de atividades físicas com o acompanhamento de um profissional, como um personal trainer.
-
 Assim, João recebe uma abordagem abrangente para sua saúde, envolvendo profissionais especializados que o ajudarão em diferentes aspectos, desde a alimentação até a atividade física. 
  </td>
  </tr>
@@ -85,6 +74,7 @@ Assim, João recebe uma abordagem abrangente para sua saúde, envolvendo profiss
  <td style="width: 25%; border: 2px solid black;"><!--EndFragment-->
 </body>
 </html>
+
 
 # **2.4	Objetos/Classes**
 
@@ -117,17 +107,3 @@ TEXTO AQUI SE TIVER !!!!
  <td style="width: 25%; border: 2px solid black;"><!--EndFragment-->
 </body>
 </html>
-
-# 3	Análise de UCP
-```diff
-- Com as tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case Points - UCP. (COCOMO, Planning Poker e APF).Descreve-se aqui uma primeira visão das tecnologias para operacionalização.
-```
-# 
-**Referências:**
-
-### IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
-### IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes — Requirements engineering
-
-```diff
-- OBSERVAÇÃO: Os itens deste modelo de especificação, recomendado pela IEEE, poderão ser complementados com novos itens caso sejam justificáveis. 
-```
