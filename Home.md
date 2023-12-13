@@ -95,7 +95,10 @@ Assim, João recebe uma abordagem abrangente para sua saúde, envolvendo profiss
  <tbody style="width: 25%; border: 2px solid black;">
  <tr>
  <td colspan="2" class="bold-title">
-TEXTO AQUI SE TIVER !!!!
+
+
+
+
  </td>
  </tr>
  <tr>
