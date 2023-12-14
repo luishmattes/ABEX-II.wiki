@@ -29,6 +29,44 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
 ## Interfaces externas
 
 ### Requisitos para interfaces gráficas de usuário (mokups/wireframes)
+<table>
+  <tbody>
+    <tr>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0001%20Capa.jpg" width="300px" height="500px" align="middle">
+      </td>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0003%20Loading.jpg" width="300px" height="500px" align="middle">
+      </td>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0002%20Login.jpg" width="300px" height="500px" align="middle">
+      </td>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0004%20Menu.jpg" width="300px" height="500px" align="middle">
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0005%20Infos.jpg" width="300px" height="500px" align="middle">
+      </td>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0006%20Infos%202.jpg" width="300px" height="500px" align="middle">
+      </td>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0007%20Escolha.jpg" width="300px" height="500px" align="middle">
+      </td>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0008%20Profissional.jpg" width="300px" height="500px" align="middle">
+      </td>
+    </tr>
+    <tr>
+      <td style="width: 25%; border: 2px solid black;">
+        <img src="https://github.com/luishmattes/ABEX-II/blob/2926ffb59c69efc3f06d86893d70c9f2e01be5c5/wiki_images/0009%20Agendar.jpg" width="300px" height="500px" align="middle">
+      </td>
+      <!-- Adicione mais linhas conforme necessário para outras imagens -->
+    </tr>
+  </tbody>
+</table>
 
 [MOCKUP Projeto.pdf](https://github.com/luishmattes/ABEX-II/files/13678610/MOCKUP.Projeto.pdf)
 
@@ -261,5 +299,6 @@ Resultado baseado no cálculo da planilha de Estimativa de Valor do Projeto Com 
  <td style="width: 25%; border: 2px solid black;"><!--EndFragment-->
 </body>
 </html>
+
 
 
