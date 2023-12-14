@@ -30,16 +30,7 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
 
 ### Requisitos para interfaces gráficas de usuário (mokups/wireframes)
 
-```diff
-
-●	Um esboço do layout gráfico sugerido para a interface;
-●	Uma descrição dos relacionamentos com outras interfaces;
-●	Um diagrama de estados/atividades, caso necessário para melhor entender-se o comportamento requerido da interface;
-●	Uma lista dos campos de dados da interface;
-●	Uma lista dos comandos da interface;
-●	BPM;
-```
-
+[MOCKUP Projeto.pdf](https://github.com/luishmattes/ABEX-II/files/13678610/MOCKUP.Projeto.pdf)
 
 
 # **Requisitos funcionais**
