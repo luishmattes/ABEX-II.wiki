@@ -44,6 +44,8 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
 
 # **Requisitos funcionais**
 
+
+
 ### Diagramas de casos de uso (Modelo UML de Casos de Uso)
 <html>
 <body>
@@ -122,9 +124,7 @@ Gabriel Riva; João Vitor Emocri; Luis Henrique Mattes de Souza; Marco Antônio 
  <thead style="width: 25%; border: 2px solid black;">
  <th style="width: 25%; border: 2px solid black;">
 
-
-Escrever aqui a descrição da tabela!!!
-
+Resultado baseado no cálculo da planilha de Estimativa de Valor do Projeto Com Use Case Points fornecida pelo prof. Radames Pereira.
 
  </th>
  </thead>
@@ -139,7 +139,7 @@ Escrever aqui a descrição da tabela!!!
  </tr>
  <tr>
  <td style="width: 25%; border: 2px solid black;">
- <img src= https://github.com/luishmattes/ABEX-II/blob/77df145c05f335370545debe85d24a6e06989e42/wiki_images/Estimativa%20de%20Custo%20de%20Desenvolviment.jpg =true align=middle>
+ <img src= https://github.com/luishmattes/ABEX-II/blob/fa6e036240e71b3cc7b1a82ee96917981ad31839/wiki_images/Estimativa%20de%20Valor%20do%20Projeto%20Com%20Use%20Case%20Points.png =true align=middle>
  </td>
  </tr>
  <tr>
